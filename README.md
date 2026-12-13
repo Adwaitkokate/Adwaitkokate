@@ -22,12 +22,12 @@ Most of my free time goes into tinkering with small ideas around my car, bike, a
 Photos, notes, and full details for everything below are kept together on my [portfolio website](https://adwaitkokate.github.io):
 
 - **Eco Drive System (EDIS)**: A student team project looking at simple ways to turn everyday driving data into practical fuel feedback, along with an Android app and a small dashboard box.
-- **Carbon Fibre Plates**: Workshop practice laying up carbon cloth by hand and curing flat sheets under vacuum.
 - **Skoda Study Chairs**: Using a pair of old Skoda Superb seats by welding simple steel frames with caster wheels for our study desk.
 - **Headlight Dimmer Test**: A small light-sensor setup trying out automatic high/low beam dipping for standard H4 bulbs.
 - **Small Loader Model**: A 3D-printed loader arm and four-wheel base driven by simple water syringes and a web test page.
 - **Expense Tracker**: A rough personal Android app I am still working on to sort bank alert messages into a list.
 - **Carculator**: A small beginner script for quick mileage, gearing, and braking calculations.
+- **Carbon Fibre Plates**: Workshop practice laying up carbon cloth by hand and curing flat sheets under vacuum.
 
 ---
 
