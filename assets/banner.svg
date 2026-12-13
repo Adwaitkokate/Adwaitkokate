@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" width="1100" height="280" role="img" aria-label="Adwait Kokate | Mechanical Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" width="1100" height="280" role="img" aria-label="Adwait Kokate">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090a0e"/>
@@ -7,9 +7,14 @@
     </linearGradient>
     <linearGradient id="bmwTachGrad" x1="0%" y1="100%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#1c69d4"/>
-      <stop offset="55%" stop-color="#38a3ff"/>
-      <stop offset="85%" stop-color="#e6c253"/>
+      <stop offset="60%" stop-color="#38a3ff"/>
+      <stop offset="88%" stop-color="#e6c253"/>
       <stop offset="100%" stop-color="#e5283d"/>
+    </linearGradient>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38a3ff" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#1c69d4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1c69d4" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1b2232" stroke-width="0.8"/>
@@ -17,46 +22,44 @@
   </defs>
 
   <rect width="1100" height="280" rx="16" fill="url(#bgGrad)"/>
-  <rect width="1100" height="280" rx="16" fill="url(#grid)" opacity="0.65"/>
+  <rect width="1100" height="280" rx="16" fill="url(#grid)" opacity="0.55"/>
   <rect x="1" y="1" width="1098" height="278" rx="15" fill="none" stroke="#242c3c" stroke-width="1.5"/>
 
-  <!-- BMW M Motorsport top-left accent stripes -->
-  <g transform="translate(52, 26)">
-    <rect x="0" y="0" width="28" height="5" rx="2" fill="#38a3ff"/>
-    <rect x="33" y="0" width="28" height="5" rx="2" fill="#1c69d4"/>
-    <rect x="66" y="0" width="28" height="5" rx="2" fill="#e5283d"/>
+  <!-- Subtle top-left accent stripes -->
+  <g transform="translate(56, 38)">
+    <rect x="0" y="0" width="26" height="4.5" rx="2" fill="#38a3ff"/>
+    <rect x="31" y="0" width="26" height="4.5" rx="2" fill="#1c69d4"/>
+    <rect x="62" y="0" width="26" height="4.5" rx="2" fill="#e5283d"/>
   </g>
 
-  <!-- CAN waveform decorative bottom trace -->
-  <polyline points="42,244 180,244 190,228 214,228 224,244 252,244 262,228 282,228 292,244 375,244 385,228 402,228 412,244 650,244"
-            fill="none" stroke="#38a3ff" stroke-width="1.5" opacity="0.5"/>
-
-  <!-- Left Copy -->
-  <text x="52" y="66" fill="#38a3ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2.4">
-    PUNE, INDIA · 18.62°N 73.79°E · PCCOE
+  <!-- Left aligned copy -->
+  <text x="56" y="74" fill="#38a3ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="2">
+    PUNE, INDIA · PCCOE
   </text>
 
-  <text x="50" y="136" fill="#ece9e2" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">
+  <text x="54" y="134" fill="#ece9e2" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">
     ADWAIT KOKATE
   </text>
 
-  <text x="52" y="176" fill="#c7cad3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="500">
-    Mechanical Engineer &amp; Third-Year B.Tech, PCCOE Pune
+  <text x="56" y="172" fill="#c7cad3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="500">
+    Third-Year Mechanical Engineering Student
   </text>
 
-  <text x="52" y="210" fill="#8f96a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8">
-    ESP32 · CAN Bus · OBD-II · Adaptive Lighting · Composites · Robotics
+  <text x="56" y="206" fill="#8f96a4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" letter-spacing="0.4">
+    Tinkering with cars, bikes, workshop builds &amp; simple software
   </text>
 
-  <!-- Right Tachometer Cluster Motif -->
-  <g transform="translate(880, 146)">
-    <circle cx="0" cy="0" r="96" fill="#0b0e15" stroke="#242c3c" stroke-width="1.5"/>
-    <path d="M -72 56 A 90 90 0 1 1 72 56" fill="none" stroke="#1d2433" stroke-width="11" stroke-linecap="round"/>
-    <path d="M -72 56 A 90 90 0 1 1 68 -24" fill="none" stroke="url(#bmwTachGrad)" stroke-width="11" stroke-linecap="round"/>
-    <path d="M 52 -72 A 90 90 0 0 1 72 56" fill="none" stroke="#e5283d" stroke-width="3" stroke-dasharray="3 5"/>
-    <line x1="0" y1="0" x2="54" y2="-46" stroke="#e5283d" stroke-width="3.5" stroke-linecap="round"/>
-    <circle cx="0" cy="0" r="8" fill="#ece9e2"/>
-    <text x="0" y="42" text-anchor="middle" fill="#ece9e2" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="700">CAN 500K</text>
-    <text x="0" y="60" text-anchor="middle" fill="#e6c253" font-family="ui-monospace, Menlo, monospace" font-size="10" letter-spacing="1.5">PATENT FILED</text>
+  <line x1="56" y1="234" x2="720" y2="234" stroke="url(#ruleGrad)" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Concentric right dial motif (exact R=76 around 0,0) -->
+  <g transform="translate(888, 140)">
+    <circle cx="0" cy="0" r="92" fill="#0b0e15" stroke="#242c3c" stroke-width="1.5"/>
+    <path d="M -53.74 53.74 A 76 76 0 1 1 53.74 53.74" fill="none" stroke="#1d2433" stroke-width="10" stroke-linecap="round"/>
+    <path d="M -53.74 53.74 A 76 76 0 1 1 68.88 -32.12" fill="none" stroke="url(#bmwTachGrad)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 62.26 -43.59 A 76 76 0 0 1 53.74 53.74" fill="none" stroke="#e5283d" stroke-width="2.5" stroke-dasharray="3 5" opacity="0.85"/>
+    <line x1="0" y1="0" x2="48.94" y2="-22.82" stroke="#e5283d" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="6" fill="#ece9e2"/>
+    <text x="0" y="38" text-anchor="middle" fill="#c7cad3" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.4">PCCOE</text>
+    <text x="0" y="55" text-anchor="middle" fill="#38a3ff" font-family="ui-monospace, Menlo, monospace" font-size="10" letter-spacing="1.8">BUILD LOG</text>
   </g>
 </svg>
